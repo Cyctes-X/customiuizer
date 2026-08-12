@@ -40,14 +40,5 @@
 * 安装或升级app时显示更多信息
 * 允许限制系统app使用网络
 
-### 下载
-* [lanzou下载](https://rz3kv5wa4g.jiandaoyun.com/dash/650e43a383027ec3225083e9)
-* [Releases](https://github.com/MonwF/customiuizer/releases)
-
 ### 备份功能
 设置备份存储在 `/sdcard/Documents/CustoMIUIzer/`
-
-------
-#### 佛系开发，随缘打赏
-
-<img src="https://user-images.githubusercontent.com/1267050/193435662-74af0ec4-80c1-4c38-99ef-ed43e1862db6.JPG" alt="Donate" width="400"/>
